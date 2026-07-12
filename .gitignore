@@ -1,0 +1,19 @@
+# WhatsApp login sessiyası (şəxsi məlumat - GitHub-a getməməlidir)
+whatsapp_session/
+
+# Excel-dəki real nömrələr (şəxsi məlumat)
+yoxlama.xlsx
+
+# Loqo keşi
+logo_cache.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Redaktor
+.vscode/
+.idea/
